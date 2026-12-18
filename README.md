@@ -1,7 +1,7 @@
 # ATM-AND-BANKING-SYSTEM
-# Reg No:
-# Name:
-# Date:
+# Reg No: 2122251200057
+# Name: VAISHNAVI T
+# Date: 15-10-2026
 
 
 # AIM:
@@ -49,9 +49,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
-
-
-
+<img width="1242" height="892" alt="image" src="https://github.com/user-attachments/assets/1aaa61a4-0b86-43c6-a0a0-98a917640bfe" />
 
 
 # CLASS DIAGRAM
@@ -68,6 +66,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1243" height="891" alt="image" src="https://github.com/user-attachments/assets/0feee5d4-8f50-4a82-b2dd-1b743f5dc450" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -76,6 +75,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1243" height="902" alt="image" src="https://github.com/user-attachments/assets/67ec61cf-1481-45c8-8512-dc0cc4beefae" />
 
 
 
@@ -88,6 +88,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
+<img width="1237" height="892" alt="image" src="https://github.com/user-attachments/assets/523b803c-a190-497e-8efb-57a684a0c704" />
 
 
 
@@ -106,6 +107,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="1242" height="897" alt="image" src="https://github.com/user-attachments/assets/0ad53c89-3d25-45fb-aa29-2a855681ea3d" />
 
 
 
@@ -127,6 +129,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1238" height="895" alt="image" src="https://github.com/user-attachments/assets/4c411cd2-6b68-4140-8d5f-e7f63a4324af" />
 
 
 
